@@ -230,6 +230,7 @@ function( compute_compiler_warning_flags C_DEFINITIONS C_FLAGS CXX_DEFINITIONS C
 			-Wno-weak-vtables
 			-Wno-weak-vtables
 			-Wno-poison-system-directories
+			-Wno-nrvo
 		)
 		if ( PROJECTS_COMPILER_CLANG_CL )
 			set( _CXX_FLAGS
